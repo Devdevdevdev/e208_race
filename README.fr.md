@@ -10,6 +10,8 @@ Des voitures électriques, des forêts vivantes, une vraie météo, et des ralen
 [![Vite](https://img.shields.io/badge/vite-8-646cff.svg)](https://vite.dev)
 [![Sans moteur de jeu](https://img.shields.io/badge/moteur%20de%20jeu-aucun-2e8b57.svg)](docs/TECHNICAL.md)
 
+### [▶️ Jouer maintenant](https://devdevdevdev.github.io/e208_race/)
+
 [🇬🇧 English](README.md) · 🇫🇷 Français
 
 ![Des monoplaces en course, des voitures de rallye dans la poussière et un circuit en ville la nuit](docs/images/gameplay.gif)
@@ -21,6 +23,11 @@ d'une ville, la nuit. Les voitures, les circuits, les sons et la musique sont **
 il n'y a aucun fichier son, ni aucun modèle venu d'un logiciel 3D.
 
 ## Jouer
+
+**[Jouez dans votre navigateur](https://devdevdevdev.github.io/e208_race/)**, sans rien installer. Il faut un ordinateur avec un clavier ou une manette,
+et une bonne carte graphique.
+
+### Sur votre ordinateur
 
 Il faut [Node.js](https://nodejs.org) 22.13 ou plus récent, et un navigateur à jour.
 

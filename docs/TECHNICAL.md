@@ -89,6 +89,11 @@ throttle and refills slowly when not in use.
 
 T goes from the tyres to all the telemetry, then to nothing.
 
+## Online version
+
+After each push to `main`, `.github/workflows/pages.yml` checks the code, builds the game and puts it online with
+GitHub Pages.
+
 ## Structure
 
 ```

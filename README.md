@@ -10,6 +10,8 @@ Electric cars, living forests, real weather, and a replay worth watching.
 [![Vite](https://img.shields.io/badge/vite-8-646cff.svg)](https://vite.dev)
 [![No game engine](https://img.shields.io/badge/game%20engine-none-2e8b57.svg)](docs/TECHNICAL.md)
 
+### [▶️ Play now](https://devdevdevdev.github.io/e208_race/)
+
 🇬🇧 English · [🇫🇷 Français](README.fr.md)
 
 ![Racing single-seaters, rally cars in the dust, and a city circuit at night](docs/images/gameplay.gif)
@@ -21,6 +23,11 @@ night. The cars, the circuits, the sounds and the music are all **made by code**
 no models from a 3D program.
 
 ## Play
+
+**[Play in your browser](https://devdevdevdev.github.io/e208_race/)**, with nothing to install. It needs a computer with a keyboard or a gamepad, and a
+good graphics card.
+
+### On your computer
 
 You need [Node.js](https://nodejs.org) 22.13 or later, and a recent browser.
 
