@@ -1,0 +1,40 @@
+{
+  "name": "e208-race",
+  "version": "0.1.0",
+  "description": "A 3D rally and circuit racing game for the browser, made with Three.js",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "car": "node scripts/build-car.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "tracks": "node scripts/build-tracks.js && prettier --write --log-level warn src/tracks/data",
+    "circuits": "node scripts/generate-test-circuits.js",
+    "trees": "node scripts/generate-tree-variants.js",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@dgreenheck/ez-tree": "^1.1.0",
+    "@eslint/js": "^10.0.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "draco3d": "^1.5.9",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.3.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "three": "^0.188.0",
+    "wavefunctioncollapse": "^2.1.0"
+  }
+}
